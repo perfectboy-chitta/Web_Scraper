@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+tabulate
+pandas
+openpyxl
+google-generativeai
+python-pptx
