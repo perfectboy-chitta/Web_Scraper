@@ -7,7 +7,7 @@ from tabulate import tabulate
 from pptx import Presentation
 from pptx.util import Inches
 
-GEMINI_API_KEY = "AIzaSyA_PKP1llc01nkZLoq-rKomwZxBUxTPhH0"
+GEMINI_API_KEY = "Your Google APi KEy"
 
 
 
